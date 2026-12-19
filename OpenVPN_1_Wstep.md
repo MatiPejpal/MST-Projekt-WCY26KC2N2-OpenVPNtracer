@@ -2,8 +2,8 @@
 
 **Dokumentacja projektowa**
 
-Autor: [imię i nazwisko]
-Grupa / przedmiot: [uzupełnij]
+Autor: Mateusz Szulc, Mateusz Pepla, Rafał Niski
+Grupa / przedmiot: WCY22KC2N2 MST
 Data: grudzień 2026
 
 ---
