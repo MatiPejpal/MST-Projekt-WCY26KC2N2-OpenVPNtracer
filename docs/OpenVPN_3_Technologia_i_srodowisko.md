@@ -78,8 +78,7 @@ python --version && git status
 
 ### 3.5. Zrzut ekranu środowiska wytwórczego
 
-> **[ Miejsce na zrzut ekranu ]**
-> Okno Visual Studio Code z otwartym folderem *ovpn-demo*, drzewem plików (src, tests, certs, README.md) oraz terminalem pokazującym wynik poleceń `python --version` i `git status`.
+><img width="1022" height="389" alt="image" src="https://github.com/user-attachments/assets/ca099fb5-bc82-48f7-93ab-aafcbd65f679" />
 
 <!-- Po wykonaniu zrzutu zastąp cytat powyżej: ![Rys. 1](screenshot.png) -->
 
